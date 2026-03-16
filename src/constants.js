@@ -1,0 +1,62 @@
+const DEBUG = {
+    showHitboxes: false,
+    playerInvincible: false,
+    showFPS: false,
+    zombieOneShot: false,
+    forceZombieCount: null,
+    forceAllZombieTypes: false,
+    endAfterOneRound: false,
+    forceBossRound: false,
+};
+
+const GAMEPLAY = {
+    gunFireRate: 0.25, // seconds per shot (default, overridden by weapon)
+    heartHealAmount: 30,
+    heartSpawnMin: 8,
+    heartSpawnMax: 15,
+    pickupScale: 0.25,
+    weaponInHandScale: 0.23,
+    grenadeCooldown: 0.9,
+    grenadeSpeed: 420,
+    grenadeDamage: 10,
+    grenadeRadius: 90,
+
+    zombieSpeed: 75,
+    zombieDamage: 15,
+    
+    bloodyZombieSpeed: 110,
+    bloodyZombieDamage: 10,
+
+    roboZombieSpeed: 60,
+    roboZombieDamage: 8,
+    roboBulletDamage: 10,
+    roboBulletSpeed: 420,
+    roboShootCooldown: 1.4,
+    
+    bossRound: 16,
+    bossHealth: 600,
+    bossScale: 0.4,
+    bossSpeed: 70,
+    bossMeleeDamage: 40,
+    bossMeleeRange: 55,
+    bossMeleeCooldown: 1.0,
+    bossRangeDamage: 28,
+    bossRangeRange: 720,
+    bossRangeCooldown: 2.2,
+    bossBeamSpeed: 520,
+    bossBeamLength: 220,
+    bossBeamRadius: 10,
+    bossSpawnDelay: 2.0,
+    bossMeleeScaleX: 1.5,
+    bossMeleeScaleY: 1.3,
+    bossMeleeDeltaW: 42,
+    bossMeleeDeltaH: 8,
+    bossMeleeOffsetX: 0,
+    bossMeleeOffsetY: 23,
+    bossZombieSpawnMin: 4.0,
+    bossZombieSpawnMax: 7.0,
+
+    roundStartDelay: 1.0,
+    startAmmoAR: 45,
+    startAmmoShotgun: 30,
+};

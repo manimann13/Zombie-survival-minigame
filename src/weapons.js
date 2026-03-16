@@ -1,0 +1,26 @@
+const WEAPONS = {
+    ar: {
+        name: "AR",
+        damage: 1,
+        fireRate: 0.18,
+        bulletSpeed: 650,
+        sprite: "assets/pickups/ar.png",
+        offsetX: 33,
+        offsetY: 22,
+        scale: GAMEPLAY.weaponInHandScale,
+        drawOverlay: false,
+    },
+    shotgun: {
+        name: "Shotgun",
+        damage: 3,
+        fireRate: 0.6,
+        bulletSpeed: 520,
+        sprite: "assets/pickups/shotgun.png",
+        offsetX: 28,
+        offsetY: 27,
+        scale: GAMEPLAY.weaponInHandScale,
+        drawOverlay: true,
+        pellets: 5,
+        spreadDeg: 18,
+    },
+};
